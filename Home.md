@@ -11,3 +11,4 @@ make armhf
 ###  Do not forget to clean already compiled files between changes from host compilation to cross compilation and vise versa by:
 
 make clean
+### libpcap-dev has to be installed
